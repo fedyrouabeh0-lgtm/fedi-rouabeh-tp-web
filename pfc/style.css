@@ -1,0 +1,4 @@
+body { max-width: 500px; margin: auto; padding: 16px; text-align: center; background: #e9eee7; color: #1c2a26; font-family: sans-serif; }
+button { font-size: 18px; padding: 14px; margin: 4px; min-width: 95px; border: 2px solid #1c2a26; border-radius: 12px; background: #f9fcf7; cursor: pointer; }
+#choix { font-size: 56px; }
+#resultat { font-size: 20px; font-weight: bold; }

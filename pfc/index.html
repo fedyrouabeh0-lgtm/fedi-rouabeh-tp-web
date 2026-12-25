@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pierre - Feuille - Ciseaux</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Pierre - Feuille - Ciseaux</h1>
+  <p>Le premier à 5 points gagne la partie.</p>
+  <h2>Vous : <span id="vous">0</span> | Ordinateur : <span id="ordi">0</span></h2>
+  <p id="choix">❓ ❓</p>
+  <p id="resultat">Faites votre choix.</p>
+  <button onclick="jouer(0)">✊<br>Pierre</button>
+  <button onclick="jouer(1)">✋<br>Feuille</button>
+  <button onclick="jouer(2)">✌️<br>Ciseaux</button>
+  <br>
+  <button onclick="rejouer()">Rejouer</button>
+  <script src="script.js"></script>
+</body>
+</html>

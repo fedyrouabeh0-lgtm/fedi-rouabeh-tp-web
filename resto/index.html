@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restaurant Dar El Benna</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>chez fedy</h1>
+    <p>Cuisine tunisienne faite maison</p>
+    <nav><a href="#menu">Menu</a><a href="#reservation">Réservation</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main>
+    <section id="menu">
+      <h2>Menu</h2>
+      <ul>
+        <li><span>Brik à l’œuf</span><b>4 DT</b></li>
+        <li><span>Couscous à l’agneau</span><b>22 DT</b></li>
+        <li><span>Ojja merguez</span><b>14 DT</b></li>
+        <li><span>Assida zgougou</span><b>7 DT</b></li>
+      </ul>
+    </section>
+    <section id="reservation">
+      <h2>Réserver une table</h2>
+      <form id="form" novalidate>
+        <label for="nom">Nom</label>
+        <input id="nom" type="text">
+        <label for="tel">Téléphone</label>
+        <input id="tel" type="tel">
+        <label for="date">Date</label>
+        <input id="date" type="date">
+        <label for="personnes">Nombre de personnes</label>
+        <input id="personnes" type="number" min="1" max="20" value="2">
+        <p id="info" aria-live="polite"></p>
+        <button type="submit">Réserver</button>
+      </form>
+    </section>
+  </main>
+  <footer id="contact">Tunis | Tél : +216 00 000 000 | Tous les jours de 12h à 23h</footer>
+  <script src="script.js"></script>
+</body>
+</html>

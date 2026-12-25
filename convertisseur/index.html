@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Convertisseur</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Convertisseur</h1>
+  <p>Longueur, masse, température et devises.</p>
+  <main>
+    <label for="categorie">Catégorie</label>
+    <select id="categorie"></select>
+    <label for="valeur">Valeur à convertir</label>
+    <input id="valeur" type="text" inputmode="decimal" placeholder="Ex. : 12,5">
+    <label for="de">De</label>
+    <select id="de"></select>
+    <button id="inverser" type="button">⇄ Inverser</button>
+    <label for="vers">Vers</label>
+    <select id="vers"></select>
+    <div id="resultat">—</div>
+    <small>Taux indicatifs (BCT, 14/12/2026).</small>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

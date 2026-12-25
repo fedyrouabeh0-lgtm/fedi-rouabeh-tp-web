@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #f3f6fb; color: #14213d; font: 17px/1.6 system-ui, sans-serif; }
+nav, main, footer { max-width: 760px; margin: auto; padding: 16px 20px; }
+nav a { color: #2546d8; margin-right: 16px; text-decoration: none; }
+h1 { font-size: 3rem; margin: 48px 0 0; }
+.role { color: #2546d8; font-size: 1.4rem; }
+section { border-top: 1px solid #d5ddec; padding: 24px 0; }
+.skills { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+.skills li { border: 1px solid #2546d8; border-radius: 6px; padding: 4px 12px; }
+.card { background: white; border: 1px solid #d5ddec; border-radius: 8px; padding: 0 16px; margin-bottom: 12px; }
+form { display: grid; gap: 8px; max-width: 420px; }
+input, textarea, button { font: inherit; padding: 10px; border: 1px solid #d5ddec; border-radius: 6px; }
+button { background: #2546d8; color: white; cursor: pointer; }
+
+/* Téléphone */
+nav { display: flex; flex-wrap: wrap; gap: 8px; }
+body { overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  h1 { font-size: 2.2rem; margin-top: 24px; }
+  .role { font-size: 1.15rem; }
+  form { max-width: 100%; }
+  button { width: 100%; }
+}

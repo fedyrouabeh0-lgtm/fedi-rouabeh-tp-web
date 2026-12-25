@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mon Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="#competences">Compétences</a>
+    <a href="#projets">Projets</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <main>
+    <h1>Votre Nom</h1>
+    <p class="role">Développeur web</p>
+    <p>Je crée des sites simples et agréables à utiliser.</p>
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <ul class="skills"><li>HTML</li><li>CSS</li><li>Git</li><li>Français</li><li>Anglais</li></ul>
+    </section>
+
+    <section id="projets">
+      <h2>Projets</h2>
+      <div class="card"><h3>Site d’un café</h3><p>Page vitrine avec menu et contact.</p></div>
+      <div class="card"><h3>Boutique en ligne</h3><p>Catalogue de produits.</p></div>
+    </section>
+
+    <section id="parcours">
+      <h2>Parcours</h2>
+      <p>2026 : Stage en développement web, Entreprise</p>
+      <p>2023 – 2026 : Licence en informatique, Université</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email : <a href="mailto:votre.email@example.com">votre.email@example.com</a></p>
+      <p>Téléphone : +216 00 000 000</p>
+  <form action="mailto:votre.email@example.com" method="post" enctype="text/plain" id="form" novalidate>
+        <label for="nom">Nom</label>
+        <input id="nom" name="Nom" type="text" required>
+        <label for="email">Email</label>
+        <input id="email" name="Email" type="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="Message" rows="5" required></textarea>
+        <p id="info" aria-live="polite"></p>
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+  <footer>© 2026 Votre Nom</footer>
+  <script src="script.js"></script>
+</body>
+</html>
